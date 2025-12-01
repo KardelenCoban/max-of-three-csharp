@@ -1,0 +1,7 @@
+C:\Users\karde\OneDrive\Desktop\SORU3\SORU3\bin\Debug\SORU3.exe.config
+C:\Users\karde\OneDrive\Desktop\SORU3\SORU3\bin\Debug\SORU3.exe
+C:\Users\karde\OneDrive\Desktop\SORU3\SORU3\bin\Debug\SORU3.pdb
+C:\Users\karde\OneDrive\Desktop\SORU3\SORU3\obj\Debug\SORU3.csproj.AssemblyReference.cache
+C:\Users\karde\OneDrive\Desktop\SORU3\SORU3\obj\Debug\SORU3.csproj.CoreCompileInputs.cache
+C:\Users\karde\OneDrive\Desktop\SORU3\SORU3\obj\Debug\SORU3.exe
+C:\Users\karde\OneDrive\Desktop\SORU3\SORU3\obj\Debug\SORU3.pdb
